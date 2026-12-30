@@ -97,7 +97,17 @@ Download the latest version directly from [**GitHub Releases**](https://github.c
 - Have a feature suggestion for your mess? [Request a Feature](https://github.com/talha-nodes/monthly_Hisab_/issues)
 
 ---
+---
+
+## 👨‍💻 Developer
+
+**Talha Jubayer** — Software & Mobile App Developer from Bangladesh, currently pursuing a B.Sc. in Computer Science & Engineering. Passionate about building clean, practical apps that solve real everyday problems—from bachelor mess accounting to modern web and cross-platform experiences.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-talhadev.cyou-0F5132?style=for-the-badge&logo=google-chrome&logoColor=white)](https://talhadev.cyou)
+[![GitHub](https://img.shields.io/badge/GitHub-talha--nodes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/talha-nodes)
+
+---
 
 <div align="center">
-Made with ❤️ in Bangladesh
+Made with ❤️ in Bangladesh • Developed by <strong>Talha Jubayer</strong>
 </div>
