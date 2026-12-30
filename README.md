@@ -83,7 +83,7 @@ Download the latest version directly from [**GitHub Releases**](https://github.c
 
 ## 🛠️ How to Install
 
-1. Download **`app-arm64-v8a-release.apk`** from the download table above.
+1. Download **`Monthly-Hisab.apk`** from the download table above.
 2. Tap the downloaded APK file on your Android phone.
 3. If prompted, allow **"Install from this source / Unknown apps"** for your browser or file manager.
 4. Open **Monthly Hisab**, tap **Continue with Google**, and create or join your mess!
