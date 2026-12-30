@@ -1,5 +1,3 @@
-# monthly_Hisab_
-Smart Mess Management App for Bangladesh — Daily Meal Tracking, Bazar, Utility &amp; Gas Bills, Auto Settlement, and PDF/XLSX Reports.
 <div align="center">
 
 # 🍽️ Monthly Hisab
@@ -8,12 +6,11 @@ Smart Mess Management App for Bangladesh — Daily Meal Tracking, Bazar, Utility
 
 *Every bite accounted — no more notebooks, broken spreadsheets, or end-of-month confusion.*
 
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/talha-nodes/monthly-hisab/releases/latest)
-[![Release](https://img.shields.io/badge/Version-v1.0.0-0F5132?style=for-the-badge)](https://github.com/talha-nodes/monthly-hisab/releases/latest)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Open Source](https://img.shields.io/badge/Open%20Source-100%25-brightgreen?style=for-the-badge)](https://github.com/talha-nodes/monthly-hisab)
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/talha-nodes/monthly_Hisab_/releases/latest)
+[![Release](https://img.shields.io/badge/Version-v1.0.0-0F5132?style=for-the-badge)](https://github.com/talha-nodes/monthly_Hisab_/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Free%20APK-2563EB?style=for-the-badge&logo=android&logoColor=white)](https://github.com/talha-nodes/monthly_Hisab_/releases/latest)
 
-[📥 Download APK](#-download-android-apk) • [✨ Features](#-key-features) • [📱 Screenshots](#-app-screenshots) • [🛠️ Install Guide](#-how-to-install)
+[📥 Download APK](#-download-android-apk) • [✨ Features](#-key-features) • [📱 Screenshots](#-app-screenshots) • [🛠️ Install Guide](#-how-to-install) • [💬 Feedback](#-feedback--bug-reports)
 
 </div>
 
@@ -28,9 +25,9 @@ Managing a bachelor or student mess shouldn't turn into a monthly headache. **Mo
 ## ✨ Key Features
 
 ### 🍛 Instant Daily Meal Tracking
-- Log **Breakfast, Lunch, Dinner, and Guest meals** in one tap (supports half-meal increments like `0.5`, `1.0`, `1.5`, etc.).
+- Log daily meals quickly with flexible increments (including half-meals like `0.5`, `1.0`, `1.5`).
 - Live **Current Meal Rate** calculated automatically from **Bazar-only** expenses.
-- Personal **My Meal History** view for every member.
+- Dedicated **My Meal History** view for every member.
 
 ### 🛒 Transparent Bazar & Duty Roster
 - Track total monthly bazar spend with category filters (**All**, **Groceries**, **Meat & Fish**, **Vegetables**).
@@ -38,19 +35,19 @@ Managing a bachelor or student mess shouldn't turn into a monthly headache. **Mo
 - Built-in **Bazar Duty Roster** so everyone knows whose turn it is next.
 
 ### ⚡ Separate Utility & Gas Bills
-- Keep **Utility Bills** (Electricity, Wi-Fi, Maid, Rent extras) and **Gas Bills** cleanly separated from the daily meal rate.
-- Instant **Paid / Unpaid** bill status right on the home dashboard.
+- Keep **Utility Bills** and **Gas Bills** cleanly separated from the daily meal rate.
+- Instant **Paid / Unpaid** bill summary right on the home dashboard.
 
 ### 💰 Deposits, Auto Settlement & Reports
-- Track member deposits with a dedicated **Private — My Deposit History** tab.
+- Track member deposits with a dedicated **Private — My Deposit History** section.
 - **Auto Settlement** calculates exact **Receivable (`+৳`)** and **Due (`-৳`)** balances for every member—zero manual math.
-- Export clean **Monthly Reports** in **XLSX, CSV, and PDF** formats for sharing or archiving.
+- Clean **Monthly Reports** to review and archive every month's mess summary.
 
 ### 👥 Multi-Mess, Roles & Full Transparency
 - **Manager & Member** role-based access with easy mess **Invitations**.
-- **Join or Create Another Mess** anytime from your profile drawer.
+- **Join or Create Another Mess** anytime right from your profile drawer.
 - Built-in **Audit Log** to keep every financial change transparent and trustworthy.
-- Fast one-tap **Google Sign-In** with encrypted local offline caching.
+- Fast one-tap **Google Sign-In** with encrypted local offline storage.
 
 ---
 
@@ -72,38 +69,34 @@ Managing a bachelor or student mess shouldn't turn into a monthly headache. **Mo
 
 ## 📥 Download Android APK
 
-Download the latest release directly from the [**GitHub Releases**](https://github.com/talha-nodes/monthly-hisab/releases/latest) page. Choose the build that matches your device:
+Download the latest version directly from [**GitHub Releases**](https://github.com/talha-nodes/monthly_Hisab_/releases/latest). Pick the build for your device:
 
 | APK File | Size | Best For | Download |
 | :--- | :---: | :--- | :---: |
-| **`app-arm64-v8a-release.apk`** ⭐ | ~27 MB | **Recommended** — Modern 64-bit Android phones (95%+ devices) | [Download](https://github.com/talha-nodes/monthly-hisab/releases/latest/download/app-arm64-v8a-release.apk) |
-| **`app-armeabi-v7a-release.apk`** | ~25 MB | Older / budget 32-bit Android phones | [Download](https://github.com/talha-nodes/monthly-hisab/releases/latest/download/app-armeabi-v7a-release.apk) |
-| **`app-x86_64-release.apk`** | ~28 MB | PC Android Emulators & x86 devices | [Download](https://github.com/talha-nodes/monthly-hisab/releases/latest/download/app-x86_64-release.apk) |
+| **`app-arm64-v8a-release.apk`** ⭐ | ~27.0 MB | **Recommended** — Modern 64-bit Android phones (95%+ devices) | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/app-arm64-v8a-release.apk) |
+| **`app-armeabi-v7a-release.apk`** | ~25.0 MB | Older / budget 32-bit Android phones | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/app-armeabi-v7a-release.apk) |
+| **`app-x86_64-release.apk`** | ~28.4 MB | PC Android Emulators & x86 devices | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/app-x86_64-release.apk) |
 
-> **Not sure which one to pick?** Download **`app-arm64-v8a-release.apk`**. If your phone shows *"App not installed"*, use **`app-armeabi-v7a-release.apk`**.
+> **Not sure which file to download?** Choose **`app-arm64-v8a-release.apk`**. If your phone says *"App not installed"*, download **`app-armeabi-v7a-release.apk`** instead.
 
 ---
 
 ## 🛠️ How to Install
 
-1. Download **`app-arm64-v8a-release.apk`** from the table above.
+1. Download **`app-arm64-v8a-release.apk`** from the download table above.
 2. Tap the downloaded APK file on your Android phone.
 3. If prompted, allow **"Install from this source / Unknown apps"** for your browser or file manager.
 4. Open **Monthly Hisab**, tap **Continue with Google**, and create or join your mess!
 
 ---
 
-## 🤝 Contributing & Feedback
+## 💬 Feedback & Bug Reports
 
-**Monthly Hisab** is proudly open source and actively maintained with regular updates.
-- Found a bug or have a feature request? [Open an Issue](https://github.com/talha-nodes/monthly-hisab/issues).
-- Want to improve the app? Fork the repository and submit a Pull Request!
+**Monthly Hisab** is actively maintained with regular updates.
+- Found a bug or glitch? [Report an Issue](https://github.com/talha-nodes/monthly_Hisab_/issues)
+- Have a feature suggestion for your mess? [Request a Feature](https://github.com/talha-nodes/monthly_Hisab_/issues)
 
 ---
-
-## 📄 License
-
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.
 
 <div align="center">
 Made with ❤️ in Bangladesh
