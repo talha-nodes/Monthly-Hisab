@@ -73,11 +73,11 @@ Download the latest version directly from [**GitHub Releases**](https://github.c
 
 | APK File | Size | Best For | Download |
 | :--- | :---: | :--- | :---: |
-| **`app-arm64-v8a-release.apk`** ⭐ | ~27.0 MB | **Recommended** — Modern 64-bit Android phones (95%+ devices) | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/app-arm64-v8a-release.apk) |
-| **`app-armeabi-v7a-release.apk`** | ~25.0 MB | Older / budget 32-bit Android phones | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/app-armeabi-v7a-release.apk) |
-| **`app-x86_64-release.apk`** | ~28.4 MB | PC Android Emulators & x86 devices | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/app-x86_64-release.apk) |
+| **`Monthly-Hisab.apk`** ⭐ | ~27.0 MB | **Recommended** — Modern 64-bit Android phones (95%+ devices) | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/Monthly-Hisab.apk) |
+| **`Monthly-Hisab-32bit.apk`** | ~25.0 MB | Older / budget 32-bit Android phones | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/Monthly-Hisab-32bit.apk) |
+| **`Monthly-Hisab-x86_64.apk`** | ~28.4 MB | PC Android Emulators & x86 devices | [Download](https://github.com/talha-nodes/monthly_Hisab_/releases/latest/download/Monthly-Hisab-x86_64.apk) |
 
-> **Not sure which file to download?** Choose **`app-arm64-v8a-release.apk`**. If your phone says *"App not installed"*, download **`app-armeabi-v7a-release.apk`** instead.
+> **Not sure which file to download?** Choose **`Monthly-Hisab.apk`**. If your phone says *"App not installed"*, download **`Monthly-Hisab-32bit.apk`** instead.
 
 ---
 
